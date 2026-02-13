@@ -1,0 +1,298 @@
+* {
+	font-weight: 500;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background: #efefef;
+	font-family: Arial, Sans-serif;
+}
+
+ul {
+	padding: 0.5rem;
+}
+
+.logo {
+	float: left;
+	width: 8%;
+	border-radius: 50%;
+	transform: scale(1.2);
+	object-fit: cover;
+	box-shadow: 0 0 25px purple;
+}
+
+.one-link {
+	display: block;
+	width: 80%;
+	background: linear-gradient(90deg, purple, blue, purple);
+	margin: 2rem auto;
+	text-align: center;
+	padding: 3rem;
+	color: #efefef;
+	text-decoration: none;
+	font-size: 1.5rem;
+	border-radius: 20px;
+	transition: 0.5s;
+	font-weight: 600;
+	text-shadow: 0 0 15px purple;
+}
+
+.one-link:hover {
+	background: linear-gradient(90deg, blue, purple, blue);
+}
+
+.sarlavha-h2 {
+	color: #000;
+	font-size: 2rem;
+	float: left;
+	margin: 1rem 4rem 0; 
+}
+
+.sarlavha-h3 {
+	background: linear-gradient(90deg, purple, blue, red);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-size: 2rem;
+	text-align: center;
+	font-weight: 600;
+}
+
+.malumot {
+	font-size: 1.6rem;
+	line-height: 50px;
+	font-weight: 500;
+}
+
+.menyu {
+	display: flex;
+	width: 90vw;
+	height: 10vh;
+	padding: 1.2rem;
+	box-shadow: 0 0 15px #000;
+	position: fixed;
+	left: 50%;
+	top: 0;
+	transform: translateX(-50%);
+	background: #efefef;
+	border-bottom-right-radius: 20px;
+	border-bottom-left-radius: 20px;
+	z-index: 100;
+	justify-items: center;
+	align-items: center;
+}
+
+.mini-contaniner {
+	display: flex;
+	width: 90%;
+	gap: 50px;
+	justify-items: center;
+	align-items: center;
+}
+
+.sarlavha-h1 {
+	text-align: center;
+	background: linear-gradient(45deg, #c900ff, #3d0080, #ff00ee, #8800ff);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	font-weight: 600;
+	font-size: 2.5rem;
+	margin: 0;
+}
+
+.menu-btn {
+	background: #efefef;
+	width: 50px;
+	height: 50px;
+	display: block;
+	border: none;
+	transition: 0.3s;
+}
+
+.menu-btn:active, .menu-btn svg:active {
+	fill: purple;
+}
+
+.menyu-qismi {
+	width: 50vw;
+	height: 100vh;
+	padding: 0;
+	position: fixed;
+	box-shadow: 0 0 10px #000;
+	background: #efefef;
+	right: 0;
+	top: 0;
+	z-index: 101;
+	transition: all 0.5s;
+	transform: translate(100vw, -100vh);
+}
+
+.menyu-qismi .menu-btn {
+	margin: 1rem 1rem 0 auto;
+}
+
+.menyu-uls {
+	list-style: none;
+	padding: 0.5rem;
+	opacity: 0;
+	transition: all 0.5s;
+}
+
+.menyu-uls li {
+	padding: 1rem;
+}
+
+.menyu-uls li a {
+	font-size: 1.4rem;
+	text-decoration: none;
+	color: purple;
+	text-shadow: 0 0 15px blue;
+	transition: 0.5s;
+}
+
+.menyu-uls li a:hover {
+	text-decoration: underline;
+}
+
+.menyu-uls li a:active {
+	color: blue;
+}
+
+.qism {
+	width: 90vw;
+	margin: 8rem auto 0;
+	display: block;
+	padding: 1rem;
+	box-shadow: 0 0 15px purple;
+	border-radius: 20px;
+}
+
+footer {
+	width: 90vw;
+	margin: 5rem auto 0;
+	padding: 1rem;
+	box-shadow: 0 -5px 15px purple;
+	border-top-right-radius: 20px;
+	border-top-left-radius: 20px;
+}
+
+.flex-ul {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	padding: 0;
+	width: 100%;
+}
+
+.flex-ul li {
+	flex-basis: 50%;
+	padding: 0;
+	margin: 1rem auto;
+}
+
+.flex-ul li a {
+	width: 80%;
+	padding: 1rem;
+	display: block;
+	text-align: center;
+	font-size: 1.5rem;
+	text-decoration: none;
+	color: purple;
+	margin: 0 auto;
+	transition: 0.5s;
+}
+
+.flex-ul li a:hover {
+	color: orange;
+}
+
+.flex-ul li a img {
+	width: 100%;
+	border-radius: 20px;
+	object-fit: cover;
+	height: 150px;
+}
+
+@media (max-width: 800px) {
+	.logo {
+		width: 70px;
+		height: 70px;
+	}
+	
+	.menyu-qismi {
+		width: 70vw;
+	}
+	
+	.menyu-uls li {
+		padding: 1.2rem;
+	}
+	
+	.menyu-uls li a {
+		font-size: 2rem;
+		text-shadow: none;
+	}
+
+	.qism {
+		margin: 10rem auto 0;
+	}
+}
+
+@media (max-width: 400px) {
+	.logo {
+		display: none;
+	}
+	
+	.flex-ul li {
+		flex-basis: 100%;
+	}
+	
+	.one-link {
+		padding: 2rem;
+	}
+	
+	.sarlavha-h2 {
+		font-size: 1.5rem;
+		margin: 2rem auto 0 2rem;		
+	}
+	
+	.malumot {
+		font-size: 1.2rem;
+		line-height: 35px;
+	}
+	
+	.menyu {
+		padding: 0.5rem;
+		height: auto;
+	}
+	
+	.mini-contaniner {
+		gap: 30px;
+	}
+	
+	.sarlavha-h1 {
+		font-size: 1.6rem;
+		margin-left: 1rem;
+		text-shadow: 0 0 25px purple;
+	}
+	
+	.menu-btn {
+		width: 40px;
+		height: 40px;
+	}
+	
+	.menyu-qismi {
+		width: 100vw;
+	}
+	
+	.menyu-qismi .menu-btn {
+		margin: 1rem 1rem auto auto;
+	}
+	
+	.menyu-uls li a {
+		font-size: 1.3rem;
+	}
+	
+	.sarlavha-h3 {
+		font-size: 1.5rem;
+	}
+}

@@ -1,0 +1,52 @@
+.ishlar-rasm {
+	width: 90%;
+	border-radius: 20px;
+	box-shadow: purple;
+	margin: 0 auto;
+	display: block;
+}
+
+.link-ul {
+	width: 100%;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.link-ul li {
+	list-style: none;
+	padding: 0;
+	flex-basis: 50%;
+}
+
+.link-ul li a {
+	width: 50%;
+	text-decoration: none;
+	color: purple;
+	display: block;
+	margin: 2rem auto;
+	text-align: center;
+	font-size: 1.5rem;
+	transition: 0.4s;
+}
+
+.link-ul li a svg {
+	width: 70%;
+	height: 70%;
+	margin: 0.5rem auto;
+	display: block;
+	transition: 0.4s;
+}
+
+.link-ul li a:hover, .link-ul li a svg:hover {
+	fill: purple;
+	color: orange;
+}
+
+
+
+@media (max-width: 400px) {
+	.flex-ul li {
+		flex-basis: 100%;
+	}
+}
